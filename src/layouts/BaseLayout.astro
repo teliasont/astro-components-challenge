@@ -12,7 +12,7 @@ const { title } = Astro.props;
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Swoop | EWU</title>
+		<title>{title} | EWU</title>
 
 	</head>
 	<body class="min-h-screen flex flex-col bg-white text-neutral-900">
@@ -20,16 +20,7 @@ const { title } = Astro.props;
  
 		<Header/>
 
-    <!-- Main -->
-		<!-- <main class="flex-1 max-w-3xl mx-auto w-full p-4 py-12">
-			<h1 class="text-4xl font-bold mb-6">Swoop</h1>
-			<p class="text-lg leading-relaxed">
-				Swoop, Eastern Washington University's mascot, is an ambassador, spirit leader,
-				and fun-loving character for the University.
-			</p>
-		</main> -->
-
-		<Main />
+		<Main><slot /></Main>
 
   
 		<Footer />
