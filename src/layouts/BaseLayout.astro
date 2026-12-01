@@ -4,6 +4,34 @@ import Header from '../components/Header.astro';
 import Main from '../components/Main.astro';
 import Footer from '../components/Footer.astro';
 
-// const { title } = Astro.props;
+const { title } = Astro.props;
 ---
 
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Swoop | EWU</title>
+
+	</head>
+	<body class="min-h-screen flex flex-col bg-white text-neutral-900">
+		
+ 
+		<Header/>
+
+    <!-- Main -->
+		<!-- <main class="flex-1 max-w-3xl mx-auto w-full p-4 py-12">
+			<h1 class="text-4xl font-bold mb-6">Swoop</h1>
+			<p class="text-lg leading-relaxed">
+				Swoop, Eastern Washington University's mascot, is an ambassador, spirit leader,
+				and fun-loving character for the University.
+			</p>
+		</main> -->
+
+		<Main />
+
+  
+		<Footer />
+	</body>
+</html>
